@@ -1,0 +1,20 @@
+{
+  "key.category.glow.main": "Glow",
+  "key.glow.halo_colour": "Halo colour",
+  "key.glow.halo_style": "Halo style",
+  "key.glow.aura_colour": "Aura colour",
+  "key.glow.aura_style": "Aura strength",
+  "key.glow.sky_colour": "Sky colour",
+  "key.glow.orb_colour": "Star colour",
+  "key.glow.orb_count": "Star count",
+  "key.glow.particle_colour": "Particle colour",
+  "key.glow.particle_amount": "Particle amount",
+  "key.glow.accent": "Accent colour",
+  "key.glow.menu": "Open Glow menu",
+  "key.glow.wing_colour": "Wing colour",
+  "key.glow.wing_style": "Wing style",
+  "key.glow.trail_colour": "Trail colour",
+  "key.glow.trail_toggle": "Trail on/off",
+  "key.glow.step_colour": "Footprint colour",
+  "key.glow.step_toggle": "Footprints on/off"
+}

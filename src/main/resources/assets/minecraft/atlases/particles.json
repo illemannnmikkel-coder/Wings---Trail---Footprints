@@ -1,0 +1,6 @@
+{
+  "sources": [
+    { "type": "minecraft:single", "resource": "glow:particle/dot" },
+    { "type": "minecraft:single", "resource": "glow:particle/star" }
+  ]
+}
